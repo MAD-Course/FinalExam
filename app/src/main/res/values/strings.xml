@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">LabExam</string>
+
+    <string name="signup_title">User Registration</string>
+    <string name="full_name">Full Name</string>
+    <string name="password">Password</string>
+    <string name="gender_label">Gender:</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="submit">Submit</string>
+
+
+</resources>    
